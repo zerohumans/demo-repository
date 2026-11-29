@@ -1,8 +1,1 @@
-pull_request_rules:
-  - name: qualified-check-test
-    conditions:
-      - base=main
-      - check-success = @github-actions/ci
-    actions:
-      comment:
-        message: "QUALIFIED-CHECK-MATCHED"
+pull_request_rules: []
