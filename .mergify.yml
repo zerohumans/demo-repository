@@ -1,1 +1,2 @@
+extends: extends-src2
 pull_request_rules: []
